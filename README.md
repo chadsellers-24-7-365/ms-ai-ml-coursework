@@ -10,4 +10,4 @@ These are class assignments, kept together here for reference. Each folder keeps
 | [`csc507-foundations-of-operating-systems/`](csc507-foundations-of-operating-systems/) | CSC507 Foundations of Operating Systems | Nov 2024 |
 | [`csc510-a-star-tsp-solver/`](csc510-a-star-tsp-solver/) | CSC510: A* search applied to a Traveling Salesman Problem using `simpleai` | Jan 2025 |
 
-For professional work, see [chadsellers-ai.pages.dev](https://chadsellers-ai.pages.dev/) and [LinkedIn](https://www.linkedin.com/in/chadsellers/).
+For professional work, see [chadsellers.ai](https://chadsellers.ai/) and [LinkedIn](https://www.linkedin.com/in/chadsellers/).
